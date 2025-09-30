@@ -1,0 +1,2 @@
+# Runtime dependencies for go-upgrader
+PyYAML>=5.1
